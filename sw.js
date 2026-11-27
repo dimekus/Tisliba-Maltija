@@ -1,4 +1,4 @@
-const CACHE_NAME = "tisliba-maltija-v123";
+const CACHE_NAME = "tisliba-maltija-v124";
 const CACHE_PREFIX = "tisliba-maltija-v";
 const APP_SHELL = [
   "./",
