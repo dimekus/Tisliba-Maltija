@@ -7,10 +7,10 @@
     "Ħ": "ittra separata u ppronunzjata"
   },
   "counts": {
-    "total": 2343,
-    "easy": 1095,
-    "medium": 980,
-    "hard": 268
+    "total": 2489,
+    "easy": 1151,
+    "medium": 1033,
+    "hard": 305
   },
   "ieReviewList": [
     "MISSIER",
@@ -23,7 +23,6 @@
     "DUBBIENA",
     "TIĠIEĠA",
     "TUFFIEĦ",
-    "QLIEZET",
     "KTIEB",
     "LAPSIJIET",
     "GĦALLIEM",
@@ -1048,7 +1047,7 @@
       "clues": {
         "grid": "Dawl fis-sema billejl"
       },
-      "image": "",
+      "image": "assets/clues/v123-kewkba.png",
       "english": "Star",
       "meaning": "Kewkba hija ballun kbir u jaħraq gassijiet fl-ispazju li jidher bħala punt ta’ dawl fis-sema..",
       "example": "Rajna kewkba tleqq fis-sema.",
@@ -1057,8 +1056,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 34,
@@ -1310,7 +1309,7 @@
       "clues": {
         "grid": "Ilma miexi bejn ixtut"
       },
-      "image": "",
+      "image": "assets/clues/v123-xmara.png",
       "english": "River",
       "meaning": "Nixxiegħa kbira ta’ ilma li timxi lejn baħar, lag jew xmara oħra.",
       "example": "Ix-xmara tgħaddi bejn żewġ irħula.",
@@ -1319,8 +1318,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 44,
@@ -1712,7 +1711,7 @@
       "clues": {
         "grid": "Annimal b’widnejn twal"
       },
-      "image": "",
+      "image": "assets/clues/v123-fenek.png",
       "english": "Rabbit",
       "meaning": "Annimal żgħir b’widnejn twal u saqajn ta’ wara b’saħħithom.",
       "example": "Il-fenek qabeż fil-ħaxix.",
@@ -1721,8 +1720,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 59,
@@ -1793,7 +1792,7 @@
       "clues": {
         "grid": "Tagħmel l-għasel"
       },
-      "image": "",
+      "image": "assets/clues/v123-naħla.png",
       "english": "Bee",
       "meaning": "Insett li jtir, jiġbor in-nektar mill-fjuri u jgħix f’kolonja.",
       "example": "In-naħla niżlet fuq il-fjura.",
@@ -1802,8 +1801,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 62,
@@ -2250,7 +2249,7 @@
       "clues": {
         "grid": "Tikber taħt l-art"
       },
-      "image": "",
+      "image": "assets/clues/v123-patata.png",
       "english": "Potato",
       "meaning": "Ħaxixa li tikber taħt l-art u tista’ tissajjar b’ħafna modi.",
       "example": "Il-patata nħmiet fil-forn.",
@@ -2259,8 +2258,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 79,
@@ -2766,7 +2765,7 @@
       "clues": {
         "grid": "Vettura li ttir"
       },
-      "image": "",
+      "image": "assets/clues/v123-ajruplan.png",
       "english": "Aeroplane",
       "meaning": "Vettura bil-ġwienaħ u b’magna li ttir fl-ajru u ġġorr nies jew tagħbija.",
       "example": "L-ajruplan telaq fil-ħin.",
@@ -2775,8 +2774,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 98,
@@ -2979,7 +2978,7 @@
       "clues": {
         "grid": "Ħaxixa twila oranġjo"
       },
-      "image": "",
+      "image": "assets/clues/v123-zunnarija.png",
       "english": "Carrot",
       "meaning": "Ħaxixa oranġjo b’għerq twil li tikber taħt l-art.",
       "example": "Qattgħet iz-zunnarija għas-soppa.",
@@ -2988,8 +2987,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 106,
@@ -3017,34 +3016,6 @@
       "eduStatus": "complete",
       "imageCredit": "",
       "imageSource": ""
-    },
-    {
-      "id": 107,
-      "answer": "QLIEZET",
-      "tokens": [
-        "Q",
-        "L",
-        "IE",
-        "Z",
-        "E",
-        "T"
-      ],
-      "difficulty": "faċli",
-      "category": "ħwejjeġ u kura",
-      "clues": {
-        "grid": "Jintlibsu mar-riġlejn"
-      },
-      "image": "assets/clues/qliezet.png",
-      "english": "Trousers (plural)",
-      "meaning": "Ħwejjeġ li jgħattu l-ġisem mill-qadd ’l isfel u għandhom parti għal kull sieq.",
-      "example": "Il-qliezet kollha tiegħu huma blu.",
-      "exampleEnglish": "All his pairs of trousers are blue.",
-      "eduImage": "",
-      "status": "reviewed",
-      "batch": "canonical-v1",
-      "eduStatus": "complete",
-      "imageCredit": "Original image generated for Tisliba Maltija",
-      "imageSource": "OpenAI image generation"
     },
     {
       "id": 108,
@@ -3833,7 +3804,7 @@
       "clues": {
         "grid": "Juri l-ħin"
       },
-      "image": "",
+      "image": "assets/clues/v123-arloġġ.png",
       "english": "Clock",
       "meaning": "Apparat li jkejjel u juri l-ħin; jista’ jkun mal-ħajt, fuq mejda jew jintlibes.",
       "example": "L-arloġġ tal-ħajt juri nofsinhar.",
@@ -3842,8 +3813,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 137,
@@ -3977,7 +3948,7 @@
       "clues": {
         "grid": "Dawl meta tinxtegħel"
       },
-      "image": "",
+      "image": "assets/clues/v123-xemgħa.png",
       "english": "Candle",
       "meaning": "Stikka tax-xama’ b’ftila li tinxtegħel biex tagħti d-dawl.",
       "example": "Xegħlet xemgħa waqt li nqata’ d-dawl.",
@@ -3986,8 +3957,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 142,
@@ -4029,7 +4000,7 @@
       "clues": {
         "grid": "Tirranġa x-xagħar bih"
       },
-      "image": "",
+      "image": "assets/clues/v123-moxt.png",
       "english": "Comb",
       "meaning": "Għodda bis-snien li tintuża biex tirranġa jew tħoll ix-xagħar.",
       "example": "Għaddiet il-moxt minn xagħarha.",
@@ -4038,8 +4009,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 144,
@@ -4792,7 +4763,7 @@
       "clues": {
         "grid": "Ġġorr ħafna passiġġieri"
       },
-      "image": "",
+      "image": "assets/clues/v123-xarabank.png",
       "english": "Bus",
       "meaning": "Vettura kbira tat-trasport pubbliku li ġġorr ħafna passiġġieri fuq rotta.",
       "example": "Ix-xarabank waslet fil-waqfa fil-ħin.",
@@ -4801,8 +4772,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 172,
@@ -6893,7 +6864,7 @@
       "clues": {
         "grid": "Sedil twil u artab"
       },
-      "image": "",
+      "image": "assets/clues/v123-sufan.png",
       "english": "Sofa",
       "meaning": "Għamara twila u ratba fejn jistgħu joqogħdu diversi persuni.",
       "example": "Poġġejna fuq is-sufan biex naraw film.",
@@ -6902,8 +6873,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 248,
@@ -6920,7 +6891,7 @@
       "clues": {
         "grid": "Tagħti d-dawl"
       },
-      "image": "",
+      "image": "assets/clues/v123-lampa.png",
       "english": "Lamp",
       "meaning": "Oġġett li juża l-elettriku jew fjuwil biex jagħti d-dawl.",
       "example": "Xegħlet il-lampa ħdejn is-sodda.",
@@ -6929,8 +6900,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 249,
@@ -7005,7 +6976,7 @@
       "clues": {
         "grid": "Isserraħ rasek fuqha"
       },
-      "image": "",
+      "image": "assets/clues/v123-imħadda.png",
       "english": "Pillow",
       "meaning": "Kuxxin artab li fuqu tistrieħ rasek meta timtedd jew torqod.",
       "example": "Poġġiet rasha fuq l-imħadda.",
@@ -7014,8 +6985,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 252,
@@ -7086,7 +7057,7 @@
       "clues": {
         "grid": "Barmil"
       },
-      "image": "",
+      "image": "assets/clues/v123-satal.png",
       "english": "Bucket",
       "meaning": "Kontenitur miftuħ u fond, normalment b’manku, li jintuża biex iġorr likwidi jew oġġetti.",
       "example": "Mela s-satal bl-ilma.",
@@ -7095,8 +7066,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 255,
@@ -7113,7 +7084,7 @@
       "clues": {
         "grid": "Tintuża biex tiknes"
       },
-      "image": "",
+      "image": "assets/clues/v123-xkupa.png",
       "english": "Broom",
       "meaning": "Għodda b’manku twil u xagħar iebes li tintuża biex tnaddaf l-art.",
       "example": "Naddfet il-kċina bl-ixkupa.",
@@ -7122,8 +7093,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 256,
@@ -7172,7 +7143,7 @@
       "clues": {
         "grid": "Tingħalaq biċ-ċavetta"
       },
-      "image": "",
+      "image": "assets/clues/v123-serratura.png",
       "english": "Lock",
       "meaning": "Mekkaniżmu f’bieb jew kaxxa li jingħalaq u jinfetaħ b’ċavetta jew kodiċi.",
       "example": "Daħħal iċ-ċavetta fis-serratura.",
@@ -7181,8 +7152,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 258,
@@ -7419,7 +7390,7 @@
       "clues": {
         "grid": "Pjanta żgħira"
       },
-      "image": "",
+      "image": "assets/clues/v123-xitla.png",
       "english": "Seedling",
       "meaning": "Pjanta żgħira u ġdida li għadha fil-bidu tat-tkabbir tagħha.",
       "example": "Poġġa x-xitla fil-ġnien.",
@@ -7428,8 +7399,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 267,
@@ -8046,7 +8017,7 @@
       "clues": {
         "grid": "Annimal makakk"
       },
-      "image": "",
+      "image": "assets/clues/v123-volpi.png",
       "english": "Fox",
       "meaning": "Annimal selvaġġ b’geddum irqiq, widnejn bil-ponta u denb twil u folt.",
       "example": "Il-volpi ħarġet mill-għar billejl.",
@@ -8055,8 +8026,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 290,
@@ -8189,7 +8160,7 @@
       "clues": {
         "grid": "Annimal żgħir bix-xewk"
       },
-      "image": "",
+      "image": "assets/clues/v123-qanfud.png",
       "english": "Hedgehog",
       "meaning": "Annimal żgħir li dahru miksi bix-xewk u li jingħalaq f’ballun biex jiddefendi ruħu.",
       "example": "Il-qanfud inħeba taħt il-weraq.",
@@ -8198,8 +8169,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 295,
@@ -8301,7 +8272,7 @@
       "clues": {
         "grid": "Żrinġ qabel jikber"
       },
-      "image": "",
+      "image": "assets/clues/v123-marżepp.png",
       "english": "Tadpole",
       "meaning": "Il-forma żgħira taż-żrinġ li tgħix fl-ilma, għandha denb u għadha bla saqajn fil-bidu.",
       "example": "Il-marżepp kien jgħum fl-għadira.",
@@ -8310,8 +8281,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 299,
@@ -8328,7 +8299,7 @@
       "clues": {
         "grid": "Krustaċju tal-baħar"
       },
-      "image": "",
+      "image": "assets/clues/v123-granċ.png",
       "english": "Crab",
       "meaning": "Annimal tal-baħar b’qoxra iebsa, diversi saqajn u żewġ dwiefer kbar bħal imqassijiet.",
       "example": "Il-granċ mexa fil-ġenb fuq ir-ramel.",
@@ -8337,8 +8308,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 300,
@@ -9850,7 +9821,7 @@
       "clues": {
         "grid": "Annimal baħri ġelatinuż"
       },
-      "image": "",
+      "image": "assets/clues/v123-brama.png",
       "english": "Jellyfish",
       "meaning": "Annimal tal-baħar artab u trasparenti li jista’ jniggeż.",
       "example": "Brama niggżitni waqt li kont qed ngħum.",
@@ -9859,36 +9830,38 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 355,
-      "answer": "GĦAKRAB",
+      "answer": "SKORPJUN",
       "tokens": [
-        "GĦ",
-        "A",
+        "S",
         "K",
+        "O",
         "R",
-        "A",
-        "B"
+        "P",
+        "J",
+        "U",
+        "N"
       ],
       "difficulty": "diffiċli",
       "category": "annimali",
       "clues": {
         "grid": "Għandu denb velenuż"
       },
-      "image": "",
+      "image": "assets/clues/v123-skorpjun.png",
       "english": "Scorpion",
       "meaning": "Annimal żgħir bi mqass u denb li jista’ jniggeż.",
-      "example": "Għakrab ħareġ minn taħt il-ġebla.",
+      "example": "Skorpjun ħareġ minn taħt il-ġebla.",
       "exampleEnglish": "A scorpion came out from under the stone.",
       "eduImage": "",
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 356,
@@ -9989,7 +9962,7 @@
       "clues": {
         "grid": "Mal-basla fit-taġen"
       },
-      "image": "",
+      "image": "assets/clues/v123-tewm.png",
       "english": "Garlic",
       "meaning": "Basla żgħira maqsuma f’sinniet li tintuża għat-tisjir.",
       "example": "Żied ftit tewm mal-ħobż biż-żejt.",
@@ -9998,8 +9971,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 360,
@@ -10213,7 +10186,7 @@
       "clues": {
         "grid": "Frotta usa’ fil-qiegħ"
       },
-      "image": "",
+      "image": "assets/clues/v123-lanġasa.png",
       "english": "Pear",
       "meaning": "Frotta ħelwa li normalment tkun idjaq fuq u usa’ fil-qiegħ.",
       "example": "Qaxxret lanġasa u qasmitha bejn it-tfal.",
@@ -10222,8 +10195,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 368,
@@ -10770,7 +10743,7 @@
       "clues": {
         "grid": "Idawwar il-viti"
       },
-      "image": "",
+      "image": "assets/clues/v123-tornavit.png",
       "english": "Screwdriver",
       "meaning": "Għodda li tintuża biex iddaħħal jew toħroġ il-viti.",
       "example": "Issikka l-vit bit-tornavit iż-żgħir.",
@@ -10779,8 +10752,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 388,
@@ -11028,7 +11001,7 @@
       "clues": {
         "grid": "Biha tqatta' l-ħatab"
       },
-      "image": "",
+      "image": "assets/clues/v123-mannara.png",
       "english": "Axe",
       "meaning": "Għodda b’xafra tqila li tintuża biex taqta’ l-injam.",
       "example": "Qata’ l-ħatab bil-mannara għall-fuklar.",
@@ -11037,8 +11010,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 397,
@@ -11113,7 +11086,7 @@
       "clues": {
         "grid": "Għall-għaġna/ħasil"
       },
-      "image": "",
+      "image": "assets/clues/v123-lembija.png",
       "english": "Wash tub",
       "meaning": "Reċipjent kbir u baxx li tradizzjonalment jintuża għall-ħasil jew ghall- ghagna tal-furnar",
       "example": "Fil-lembija kienu jaħslu l-lożor kollha.",
@@ -11122,8 +11095,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 400,
@@ -16068,7 +16041,7 @@
       "clues": {
         "grid": "Tinsiġha l-brimba"
       },
-      "image": "",
+      "image": "assets/clues/v123-għanqbuta.png",
       "english": "Spider web",
       "meaning": "Xibka rqiqa ta’ ħjut li tinsiġ il-brimba biex taqbad l-insetti.",
       "example": "Sibna għanqbuta kbira fir-rokna tal-kamra.",
@@ -16077,8 +16050,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 580,
@@ -18510,7 +18483,7 @@
       "clues": {
         "grid": "Jintlibes fuq ir-riġlejn"
       },
-      "image": "",
+      "image": "assets/clues/qliezet.png",
       "english": "Trousers",
       "meaning": "Libsa li tgħatti l-parti t’isfel tal-ġisem, b’parti separata għal kull riġel.",
       "example": "Libes qalziet blu u qmis bajda.",
@@ -18519,8 +18492,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 669,
@@ -19144,7 +19117,7 @@
       "clues": {
         "grid": "Fih tqabbad in-nar"
       },
-      "image": "",
+      "image": "assets/clues/v123-fuklar.png",
       "english": "Fireplace, hearth",
       "meaning": "Post fil-ħajt tad-dar, taħt iċ-ċumnija, fejn jinxtegħel in-nar.",
       "example": "Fil-kesħa qgħadna madwar il-fuklar.",
@@ -19153,8 +19126,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 691,
@@ -20116,7 +20089,7 @@
       "clues": {
         "grid": "Jużaha l-ħaddied"
       },
-      "image": "",
+      "image": "assets/clues/v123-inkwina.png",
       "english": "Anvil",
       "meaning": "Blokk tqil tal-ħadid li fuqu l-ħaddied isawwar il-metall bil-martell.",
       "example": "Il-ħaddied sawwar il-vireg sħan fuq l-inkwina.",
@@ -20125,8 +20098,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 726,
@@ -20411,7 +20384,7 @@
       "clues": {
         "grid": "Biha tiċċaqlaq l-arja"
       },
-      "image": "",
+      "image": "assets/clues/v123-mrewħa.png",
       "english": "Fan",
       "meaning": "Oġġett jew magna li tiċċaqlaq l-arja biex tkessaħ.",
       "example": "Fis-sħana xgħelna l-imrewħa fil-kamra.",
@@ -20420,8 +20393,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 737,
@@ -20665,7 +20638,7 @@
       "clues": {
         "grid": "Dgħajsa primittiva"
       },
-      "image": "",
+      "image": "assets/clues/v123-ċattra.png",
       "english": "Raft",
       "meaning": "Biċċiet tal-injam marbuta flimkien biex jgħumu fuq l-ilma.",
       "example": "Is-superstiti għamlu ċattra biex jaslu sax-xatt.",
@@ -20674,8 +20647,8 @@
       "status": "reviewed",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 746,
@@ -28477,7 +28450,7 @@
       "clues": {
         "grid": "Tħabbat biha mal-bieb"
       },
-      "image": "",
+      "image": "assets/clues/v123-ħabbata.png",
       "english": "Door knocker",
       "meaning": "Oġġett tal-metall imwaħħal mal-bieb li bih tħabbat biex jiftħulek.",
       "example": "Il-ħabbata tal-ottun kellha forma ta’ denfil.",
@@ -28486,8 +28459,8 @@
       "status": "ġdid",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1030,
@@ -29130,7 +29103,7 @@
       "clues": {
         "grid": "Ħaxixa ħamra skura"
       },
-      "image": "",
+      "image": "assets/clues/v123-pitrava.png",
       "english": "Beetroot",
       "meaning": "Għerq tond u aħmar skur li jissajjar jew jittiekel fl-insalata.",
       "example": "Il-pitrava tebgħet il-platt kollu aħmar.",
@@ -29139,8 +29112,8 @@
       "status": "ġdid",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1053,
@@ -40541,7 +40514,7 @@
       "clues": {
         "grid": "Ballun tas-suf"
       },
-      "image": "",
+      "image": "assets/clues/v123-kobba.png",
       "english": "Ball of wool/thread",
       "meaning": "Ballun ta’ ħajt jew suf imkebbeb.",
       "example": "Il-qattus żarbat il-kobba tas-suf.",
@@ -40550,8 +40523,8 @@
       "status": "ġdid",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1460,
@@ -41676,7 +41649,7 @@
       "clues": {
         "grid": "Tużah mar-rebekkin"
       },
-      "image": "",
+      "image": "assets/clues/v123-trapan.png",
       "english": "Drill",
       "meaning": "Għodda li ddur u tagħmel toqob.",
       "example": "Bit-trapan għamel toqba għall-kwadru.",
@@ -41685,8 +41658,8 @@
       "status": "ġdid",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1500,
@@ -53740,7 +53713,7 @@
       "clues": {
         "grid": "Taqla’ l-imsiemer"
       },
-      "image": "",
+      "image": "assets/clues/v123-tnalja.png",
       "english": "Pincers, pliers",
       "meaning": "Għodda b’żewġ xedaqijiet li taqbad u taqla’ l-imsiemer.",
       "example": "Qala’ l-musmar bit-tnalja.",
@@ -53749,8 +53722,8 @@
       "status": "ġdid",
       "batch": "canonical-v1",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1936,
@@ -54110,7 +54083,7 @@
       "clues": {
         "grid": "Ġemel b’ħotba waħda"
       },
-      "image": "",
+      "image": "assets/clues/v123-dromedarju.png",
       "english": "Dromedary",
       "meaning": "Ġemel b’ħotba waħda li jgħix fid-deżerti tal-Afrika u tal-Arabja.",
       "example": "Id-dromedarju jista’ jimxi ġranet bla ilma.",
@@ -54119,8 +54092,8 @@
       "status": "miżjud minn Pakkett 1",
       "batch": "pakkett-1-v118",
       "eduStatus": "complete",
-      "imageCredit": "",
-      "imageSource": ""
+      "imageCredit": "Original illustration for Tisliba Maltija",
+      "imageSource": "OpenAI image generation"
     },
     {
       "id": 1949,
@@ -65586,6 +65559,4258 @@
       "eduStatus": "complete",
       "imageCredit": "",
       "imageSource": ""
+    },
+    {
+      "id": 2388.0,
+      "answer": "KUKKUMANN",
+      "tokens": [
+        "K",
+        "U",
+        "K",
+        "K",
+        "U",
+        "M",
+        "A",
+        "N",
+        "N"
+      ],
+      "difficulty": "faċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Għasfur tal-lejl"
+      },
+      "image": "",
+      "english": "Owl",
+      "meaning": "Għasfur b’għajnejn kbar li jtir fid-dlam.",
+      "example": "Il-kukkumann jgħajjat bil-lejl.",
+      "exampleEnglish": "The owl hoots at night.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2389.0,
+      "answer": "RIXA",
+      "tokens": [
+        "R",
+        "I",
+        "X",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Waħda fill-ġwienaħ"
+      },
+      "image": "",
+      "english": "Feather",
+      "meaning": "Biċċa ħafifa minn dawk li jkopru l-għasfur.",
+      "example": "Sibt rixa bajda fil-ġnien.",
+      "exampleEnglish": "I found a white feather in the garden.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2390.0,
+      "answer": "WIŻGĦA",
+      "tokens": [
+        "W",
+        "I",
+        "Ż",
+        "GĦ",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Timxi mal-ħajt bil-lejl"
+      },
+      "image": "",
+      "english": "Gecko",
+      "meaning": "Rettili żgħir u griż li jitla’ mal-ħitan.",
+      "example": "Rajt wiżgħa mal-ħajt ħdejn il-lampa.",
+      "exampleEnglish": "I saw a gecko on the wall near the lamp.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2391.0,
+      "answer": "ĊIMPANŻI",
+      "tokens": [
+        "Ċ",
+        "I",
+        "M",
+        "P",
+        "A",
+        "N",
+        "Ż",
+        "I"
+      ],
+      "difficulty": "faċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Xadin għaqli ħafna"
+      },
+      "image": "",
+      "english": "Chimpanzee",
+      "meaning": "Xadina kbira mill-Afrika, qrib il-bniedem.",
+      "example": "Iċ-ċimpanżi uża zokk biex jiekol in-nemel.",
+      "exampleEnglish": "The chimpanzee used a stick to eat ants.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2392.0,
+      "answer": "BAĦĦAR",
+      "tokens": [
+        "B",
+        "A",
+        "Ħ",
+        "Ħ",
+        "A",
+        "R"
+      ],
+      "difficulty": "faċli",
+      "category": "baħar u sajd",
+      "clues": {
+        "grid": "Jaħdem fuq il-vapur"
+      },
+      "image": "",
+      "english": "Sailor",
+      "meaning": "Persuna li taħdem fuq il-baħar.",
+      "example": "Il-baħħar ra l-art mill-bogħod.",
+      "exampleEnglish": "The sailor saw land from afar.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2393.0,
+      "answer": "LAMPUKA",
+      "tokens": [
+        "L",
+        "A",
+        "M",
+        "P",
+        "U",
+        "K",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "baħar u sajd",
+      "clues": {
+        "grid": "Ħuta tal-ħarifa"
+      },
+      "image": "",
+      "english": "Dolphinfish, mahi-mahi",
+      "meaning": "Ħuta Maltija tal-ħarifa, spiss issir fit-torta.",
+      "example": "Ommi xtrat lampuka friska mis-suq.",
+      "exampleEnglish": "My mother bought a fresh lampuka from the market.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2394.0,
+      "answer": "WARD",
+      "tokens": [
+        "W",
+        "A",
+        "R",
+        "D"
+      ],
+      "difficulty": "faċli",
+      "category": "biedja u pjanti",
+      "clues": {
+        "grid": "Fjuri bix-xewk"
+      },
+      "image": "",
+      "english": "Roses",
+      "meaning": "Ħafna fjuri li għandhom riħa ħelwa u zokk bix-xewk.",
+      "example": "Tani qabda ward aħmar.",
+      "exampleEnglish": "He gave me a bunch of red roses.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2395.0,
+      "answer": "DETERĠENT",
+      "tokens": [
+        "D",
+        "E",
+        "T",
+        "E",
+        "R",
+        "Ġ",
+        "E",
+        "N",
+        "T"
+      ],
+      "difficulty": "faċli",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Għall-ħasil tal-ħwejjeġ"
+      },
+      "image": "",
+      "english": "Detergent",
+      "meaning": "Likwidu jew trab li jnaddaf.",
+      "example": "Poġġi d-deterġent fil-magna tal-ħasil.",
+      "exampleEnglish": "Put the detergent in the washing machine.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2396.0,
+      "answer": "KANĊELL",
+      "tokens": [
+        "K",
+        "A",
+        "N",
+        "Ċ",
+        "E",
+        "L",
+        "L"
+      ],
+      "difficulty": "faċli",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Grada kbira"
+      },
+      "image": "",
+      "english": "Gate",
+      "meaning": "Bieb tal-ħadid jew tal-injam li jagħlaq il-bitħa.",
+      "example": "Agħlaq il-kanċell biex il-kelb ma joħroġx.",
+      "exampleEnglish": "Close the gate so the dog doesn't get out.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2397.0,
+      "answer": "PULTRUNA",
+      "tokens": [
+        "P",
+        "U",
+        "L",
+        "T",
+        "R",
+        "U",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Siġġu kbir u komdu"
+      },
+      "image": "",
+      "english": "Armchair",
+      "meaning": "Siġġu kbir u mbattan b’postijiet għad-dirgħajn.",
+      "example": "In-nannu jorqod fuq il-pultruna.",
+      "exampleEnglish": "Grandpa sleeps in the armchair.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2398.0,
+      "answer": "VASKA",
+      "tokens": [
+        "V",
+        "A",
+        "S",
+        "K",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Fiha jgħumu l-ħut"
+      },
+      "image": "",
+      "english": "Basin, fishpond",
+      "meaning": "Reċipjent jew ġibjun kbir tal-ilma.",
+      "example": "Fil-ġnien hemm vaska bil-ħut aħmar.",
+      "exampleEnglish": "In the garden there is a pond with goldfish.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2399.0,
+      "answer": "SPERANZA",
+      "tokens": [
+        "S",
+        "P",
+        "E",
+        "R",
+        "A",
+        "N",
+        "Z",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Temmen li ġej il-ġid"
+      },
+      "image": "",
+      "english": "Hope",
+      "meaning": "Is-sentiment li xi ħaġa tajba se sseħħ.",
+      "example": "Għandna speranza li jfiq malajr.",
+      "exampleEnglish": "We have hope that he recovers quickly.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2400.0,
+      "answer": "MARKA",
+      "tokens": [
+        "M",
+        "A",
+        "R",
+        "K",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "flus u kummerċ",
+      "clues": {
+        "grid": "Isem fuq il-prodott"
+      },
+      "image": "",
+      "english": "Brand, mark",
+      "meaning": "Isem jew sinjal ta’ kumpanija fuq il-prodotti tagħha.",
+      "example": "Liema marka ta’ żraben tippreferi?",
+      "exampleEnglish": "Which brand of shoes do you prefer?",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2401.0,
+      "answer": "PRODOTT",
+      "tokens": [
+        "P",
+        "R",
+        "O",
+        "D",
+        "O",
+        "T",
+        "T"
+      ],
+      "difficulty": "faċli",
+      "category": "flus u kummerċ",
+      "clues": {
+        "grid": "Isir biex jinbiegħ"
+      },
+      "image": "",
+      "english": "Product",
+      "meaning": "Oġġett magħmul f’fabbrika jew mill-biedja.",
+      "example": "Il-ġbejna hija prodott Għawdxi.",
+      "exampleEnglish": "Ġbejna is a Gozitan product.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2402.0,
+      "answer": "SERVIZZ",
+      "tokens": [
+        "S",
+        "E",
+        "R",
+        "V",
+        "I",
+        "Z",
+        "Z"
+      ],
+      "difficulty": "faċli",
+      "category": "flus u kummerċ",
+      "clues": {
+        "grid": "Tħallas għalih biex isir"
+      },
+      "image": "",
+      "english": "Service",
+      "meaning": "Xogħol li jsir għal xi ħadd ieħor.",
+      "example": "Is-servizz f’dan ir-ristorant tajjeb.",
+      "exampleEnglish": "The service at this restaurant is good.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2403.0,
+      "answer": "KARTUNA",
+      "tokens": [
+        "K",
+        "A",
+        "R",
+        "T",
+        "U",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Karta ħoxna"
+      },
+      "image": "",
+      "english": "Cardboard",
+      "meaning": "Karta iebsa u ħoxna li minnha jsiru l-kaxxi.",
+      "example": "Il-ġugarelli ġew f’kaxxa tal-kartuna.",
+      "exampleEnglish": "The toys came in a cardboard box.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2404.0,
+      "answer": "KAMOMILLA",
+      "tokens": [
+        "K",
+        "A",
+        "M",
+        "O",
+        "M",
+        "I",
+        "L",
+        "L",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Te li jserraħ"
+      },
+      "image": "",
+      "english": "Chamomile",
+      "meaning": "Pjanta b’fjuri bojod li minnha jsir te kalm.",
+      "example": "Qabel norqod nixrob kikkra kamomilla.",
+      "exampleEnglish": "Before sleeping I drink a cup of chamomile.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2405.0,
+      "answer": "KARAMELLA",
+      "tokens": [
+        "K",
+        "A",
+        "R",
+        "A",
+        "M",
+        "E",
+        "L",
+        "L",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Ħelwa żgħira tal-but"
+      },
+      "image": "",
+      "english": "Sweet, candy",
+      "meaning": "Ħelu żgħir u iebes li jinħall fil-ħalq.",
+      "example": "It-tabib tani karamella wara l-injezzjoni.",
+      "exampleEnglish": "The doctor gave me a sweet after the injection.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2406.0,
+      "answer": "KIWI",
+      "tokens": [
+        "K",
+        "I",
+        "W",
+        "I"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Frotta ħadra bil-pil"
+      },
+      "image": "",
+      "english": "Kiwi",
+      "meaning": "Frotta b’qoxra kannella u laħam aħdar ġewwa.",
+      "example": "Qaxxar il-kiwi u qattgħu biċċiet.",
+      "exampleEnglish": "Peel the kiwi and cut it into pieces.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2407.0,
+      "answer": "PRANZU",
+      "tokens": [
+        "P",
+        "R",
+        "A",
+        "N",
+        "Z",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Ikla f’nofsinhar"
+      },
+      "image": "",
+      "english": "Lunch",
+      "meaning": "L-ikla ewlenija tal-ġurnata, f’nofsinhar.",
+      "example": "Il-Ħadd il-pranzu jkun għand in-nanna.",
+      "exampleEnglish": "On Sunday lunch is at grandma's.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2408.0,
+      "answer": "PULPETTI",
+      "tokens": [
+        "P",
+        "U",
+        "L",
+        "P",
+        "E",
+        "T",
+        "T",
+        "I"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Blalen tal-laħam"
+      },
+      "image": "",
+      "english": "Meatballs",
+      "meaning": "Laħam ikkapuljat iffurmat f’blalen u moqli.",
+      "example": "Kilna l-pulpetti biz-zalza.",
+      "exampleEnglish": "We ate meatballs with sauce.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2409.0,
+      "answer": "ĦJAR",
+      "tokens": [
+        "Ħ",
+        "J",
+        "A",
+        "R"
+      ],
+      "difficulty": "faċli",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Ħaxix twil tal-insalata"
+      },
+      "image": "",
+      "english": "Cucumber",
+      "meaning": "Ħaxix twil u aħdar, mimli ilma.",
+      "example": "Qattajt il-ħjar għall-insalata.",
+      "exampleEnglish": "I cut the cucumber for the salad.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2410.0,
+      "answer": "GĦATU",
+      "tokens": [
+        "GĦ",
+        "A",
+        "T",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "kċina",
+      "clues": {
+        "grid": "Jagħlaq il-borma"
+      },
+      "image": "",
+      "english": "Lid",
+      "meaning": "Biċċa li tagħlaq il-ħalq ta’ borma jew vażett.",
+      "example": "Poġġejt l-għatu fuq il-borma.",
+      "exampleEnglish": "I put the lid on the pot.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2411.0,
+      "answer": "ARMONIKA",
+      "tokens": [
+        "A",
+        "R",
+        "M",
+        "O",
+        "N",
+        "I",
+        "K",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Strument tal-ħalq"
+      },
+      "image": "",
+      "english": "Harmonica",
+      "meaning": "Strument żgħir li jindaqq billi tonfoħ u tiġbed in-nifs.",
+      "example": "In-nannu kien idoqq l-armonika.",
+      "exampleEnglish": "Grandpa used to play the harmonica.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2412.0,
+      "answer": "BALLERINA",
+      "tokens": [
+        "B",
+        "A",
+        "L",
+        "L",
+        "E",
+        "R",
+        "I",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Tiżfen fuq il-ponot"
+      },
+      "image": "",
+      "english": "Ballerina",
+      "meaning": "Mara li tiżfen il-ballet.",
+      "example": "Il-ballerina dawret fuq ponot subgħajha.",
+      "exampleEnglish": "The ballerina spun on the tips of her toes.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2413.0,
+      "answer": "FIGURA",
+      "tokens": [
+        "F",
+        "I",
+        "G",
+        "U",
+        "R",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Forma jew stampa"
+      },
+      "image": "",
+      "english": "Figure",
+      "meaning": "Sura ta’ persuna jew ħaġa; jew numru miktub.",
+      "example": "Fil-ktieb hemm figura ta’ ċikonja.",
+      "exampleEnglish": "In the book there is a figure of a stork.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2414.0,
+      "answer": "KOMIKU",
+      "tokens": [
+        "K",
+        "O",
+        "M",
+        "I",
+        "K",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Iġiegħlek tidħak"
+      },
+      "image": "",
+      "english": "Comedian; funny",
+      "meaning": "Persuna jew xi ħaġa li tidħkek.",
+      "example": "Il-komiku għamilna nidħku ħafna.",
+      "exampleEnglish": "The comedian made us laugh a lot.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2415.0,
+      "answer": "PJANISTA",
+      "tokens": [
+        "P",
+        "J",
+        "A",
+        "N",
+        "I",
+        "S",
+        "T",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Idoqq it-tasti"
+      },
+      "image": "",
+      "english": "Pianist",
+      "meaning": "Persuna li ddoqq il-pjanu.",
+      "example": "Il-pjanista daqq biċċa ta’ Chopin.",
+      "exampleEnglish": "The pianist played a piece by Chopin.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2416.0,
+      "answer": "SKALA",
+      "tokens": [
+        "S",
+        "K",
+        "A",
+        "L",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Do, re, mi, fa"
+      },
+      "image": "",
+      "english": "Scale",
+      "meaning": "Sensiela ta’ noti jew ta’ numri wara xulxin.",
+      "example": "Il-mużiċisti jibdew b’skala sempliċi.",
+      "exampleEnglish": "Musicians start with a simple scale.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2417.0,
+      "answer": "TROMBA",
+      "tokens": [
+        "T",
+        "R",
+        "O",
+        "M",
+        "B",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Tonfoħ fiha fil-banda"
+      },
+      "image": "",
+      "english": "Trumpet",
+      "meaning": "Strument tar-ram li jindaqq billi tonfoħ fih.",
+      "example": "It-tromba tat il-bidu tal-marċ.",
+      "exampleEnglish": "The trumpet signalled the start of the march.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2418.0,
+      "answer": "FJAMMI",
+      "tokens": [
+        "F",
+        "J",
+        "A",
+        "M",
+        "M",
+        "I"
+      ],
+      "difficulty": "faċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Ilsna tan-nar"
+      },
+      "image": "",
+      "english": "Flames",
+      "meaning": "Id-dawl sħun li jitla’ minn xi ħaġa li qed taqbad.",
+      "example": "Il-fjammi telgħu sas-saqaf.",
+      "exampleEnglish": "The flames rose to the ceiling.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2419.0,
+      "answer": "FORESTA",
+      "tokens": [
+        "F",
+        "O",
+        "R",
+        "E",
+        "S",
+        "T",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Ħafna siġar flimkien"
+      },
+      "image": "",
+      "english": "Forest",
+      "meaning": "Art kbira mimlija siġar u pjanti.",
+      "example": "Il-volpi tgħix fil-foresta.",
+      "exampleEnglish": "The fox lives in the forest.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2420.0,
+      "answer": "LAVA",
+      "tokens": [
+        "L",
+        "A",
+        "V",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Toħroġ mill-vulkan"
+      },
+      "image": "",
+      "english": "Lava",
+      "meaning": "Blat imdewweb u sħun ħafna li joħroġ mill-art.",
+      "example": "Il-lava niżlet mill-muntanja ta’ Etna.",
+      "exampleEnglish": "The lava came down Mount Etna.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2421.0,
+      "answer": "LIKWIDU",
+      "tokens": [
+        "L",
+        "I",
+        "K",
+        "W",
+        "I",
+        "D",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Mhux gass jew solidu"
+      },
+      "image": "",
+      "english": "Liquid",
+      "meaning": "Sustanza li tiċċarċar u tieħu l-għamla tar-reċipjent.",
+      "example": "Il-ħalib huwa likwidu.",
+      "exampleEnglish": "Milk is a liquid.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2422.0,
+      "answer": "TSUNAMI",
+      "tokens": [
+        "T",
+        "S",
+        "U",
+        "N",
+        "A",
+        "M",
+        "I"
+      ],
+      "difficulty": "faċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Mewġa enormi"
+      },
+      "image": "",
+      "english": "Tsunami",
+      "meaning": "Mewġa kbira ħafna li tiġi wara terremot.",
+      "example": "It-tsunami għereq il-kosta.",
+      "exampleEnglish": "The tsunami flooded the coast.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2423.0,
+      "answer": "SINJORINA",
+      "tokens": [
+        "S",
+        "I",
+        "N",
+        "J",
+        "O",
+        "R",
+        "I",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "nies",
+      "clues": {
+        "grid": "Mara mhux miżżewġa"
+      },
+      "image": "",
+      "english": "Miss, young lady",
+      "meaning": "Kelma ta’ rispett għal tfajla jew mara mhux miżżewġa.",
+      "example": "Is-sinjurina tal-ħanut kienet ġentili ħafna.",
+      "exampleEnglish": "The young lady in the shop was very kind.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2424.0,
+      "answer": "BILJUN",
+      "tokens": [
+        "B",
+        "I",
+        "L",
+        "J",
+        "U",
+        "N"
+      ],
+      "difficulty": "faċli",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Elf miljun"
+      },
+      "image": "",
+      "english": "Billion",
+      "meaning": "In-numru elf miljun.",
+      "example": "Id-dinja għandha iktar minn tmien biljun ruħ.",
+      "exampleEnglish": "The world has more than eight billion people.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2425.0,
+      "answer": "KILOGRAMMA",
+      "tokens": [
+        "K",
+        "I",
+        "L",
+        "O",
+        "G",
+        "R",
+        "A",
+        "M",
+        "M",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Elf gramma"
+      },
+      "image": "",
+      "english": "Kilogram",
+      "meaning": "Kejl tal-piż li jagħmel elf gramma.",
+      "example": "Xtrajt kilogramma tadam.",
+      "exampleEnglish": "I bought a kilogram of tomatoes.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2426.0,
+      "answer": "LANTERNA",
+      "tokens": [
+        "L",
+        "A",
+        "N",
+        "T",
+        "E",
+        "R",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "oġġetti",
+      "clues": {
+        "grid": "Dawl li jinġarr bl-id"
+      },
+      "image": "",
+      "english": "Lantern",
+      "meaning": "Lampa bi ħġieġ u manku biex iġġorrha.",
+      "example": "Il-baħħar xegħel lanterna fuq il-lanċa.",
+      "exampleEnglish": "The sailor lit a lantern on the boat.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2427.0,
+      "answer": "MUDELL",
+      "tokens": [
+        "M",
+        "U",
+        "D",
+        "E",
+        "L",
+        "L"
+      ],
+      "difficulty": "faċli",
+      "category": "oġġetti",
+      "clues": {
+        "grid": "Kopja ċkejkna"
+      },
+      "image": "",
+      "english": "Model",
+      "meaning": "Verżjoni żgħira ta’ xi ħaġa, jew persuna li turi l-ħwejjeġ.",
+      "example": "Bena mudell tal-Katidral.",
+      "exampleEnglish": "He built a model of the Cathedral.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2428.0,
+      "answer": "ĦOLQA",
+      "tokens": [
+        "Ħ",
+        "O",
+        "L",
+        "Q",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "oġġetti",
+      "clues": {
+        "grid": "Biċċa waħda tal-katina"
+      },
+      "image": "",
+      "english": "Link (of a chain)",
+      "meaning": "Ċirku żgħir tal-metall li jingħaqad ma’ oħrajn biex jagħmel katina.",
+      "example": "Inkisret ħolqa mill-katina tal-bajsikil.",
+      "exampleEnglish": "A link broke on the bicycle chain.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2429.0,
+      "answer": "KAJAK",
+      "tokens": [
+        "K",
+        "A",
+        "J",
+        "A",
+        "K"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Dgħajsa ħafifa u dejqa"
+      },
+      "image": "",
+      "english": "Kayak",
+      "meaning": "Dgħajsa dejqa għal persuna waħda, b’moqdief b’żewġ xfafar.",
+      "example": "Dorna l-gżira bil-kajak.",
+      "exampleEnglish": "We went round the island by kayak.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2430.0,
+      "answer": "PASSATEMP",
+      "tokens": [
+        "P",
+        "A",
+        "S",
+        "S",
+        "A",
+        "T",
+        "E",
+        "M",
+        "P"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Tagħmlu fil-ħin liberu"
+      },
+      "image": "",
+      "english": "Hobby, pastime",
+      "meaning": "Attività li tagħmel għall-pjaċir meta ma taħdimx.",
+      "example": "Il-passatemp tiegħi huwa l-ġardinaġġ.",
+      "exampleEnglish": "My hobby is gardening.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2431.0,
+      "answer": "PASSIĠĠATA",
+      "tokens": [
+        "P",
+        "A",
+        "S",
+        "S",
+        "I",
+        "Ġ",
+        "Ġ",
+        "A",
+        "T",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Mixja għall-gost"
+      },
+      "image": "",
+      "english": "Stroll, walk",
+      "meaning": "Mixja bil-mod biex tieħu l-arja u tistrieħ.",
+      "example": "Filgħaxija morna passiġġata max-xatt.",
+      "exampleEnglish": "In the evening we went for a stroll along the seafront.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2432.0,
+      "answer": "RAKKETTA",
+      "tokens": [
+        "R",
+        "A",
+        "K",
+        "K",
+        "E",
+        "T",
+        "T",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Biha tolqot il-ballun"
+      },
+      "image": "",
+      "english": "Racket",
+      "meaning": "Għodda b’manku u xibka biex tilgħab it-tennis.",
+      "example": "Xtrajt rakketta ġdida għat-tennis.",
+      "exampleEnglish": "I bought a new tennis racket.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2433.0,
+      "answer": "REBBIEĦ",
+      "tokens": [
+        "R",
+        "E",
+        "B",
+        "B",
+        "IE",
+        "Ħ"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Ġie l-ewwel"
+      },
+      "image": "",
+      "english": "Winner",
+      "meaning": "Persuna li tirbaħ logħba jew kompetizzjoni.",
+      "example": "Ir-rebbieħ ħa l-premju u l-medalja.",
+      "exampleEnglish": "The winner took the prize and the medal.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2434.0,
+      "answer": "TOMBLA",
+      "tokens": [
+        "T",
+        "O",
+        "M",
+        "B",
+        "L",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Numri u kartelli"
+      },
+      "image": "",
+      "english": "Bingo, tombola",
+      "meaning": "Logħba fejn jissejħu n-numri u tħassarhom mill-kartella.",
+      "example": "Fil-każin kien hemm it-tombla.",
+      "exampleEnglish": "There was bingo at the club.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2435.0,
+      "answer": "ĠINNASJU",
+      "tokens": [
+        "Ġ",
+        "I",
+        "N",
+        "N",
+        "A",
+        "S",
+        "J",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Fih tagħmel l-eżerċizzju"
+      },
+      "image": "",
+      "english": "Gym",
+      "meaning": "Post b’magni u għodod għall-eżerċizzju.",
+      "example": "Kull filgħaxija mmur il-ġinnasju.",
+      "exampleEnglish": "Every evening I go to the gym.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2436.0,
+      "answer": "IMPJEGAT",
+      "tokens": [
+        "I",
+        "M",
+        "P",
+        "J",
+        "E",
+        "G",
+        "A",
+        "T"
+      ],
+      "difficulty": "faċli",
+      "category": "snajja u xogħlijiet",
+      "clues": {
+        "grid": "Jaħdem għand ħaddieħor"
+      },
+      "image": "",
+      "english": "Employee",
+      "meaning": "Persuna li taħdem f’kumpanija bil-paga.",
+      "example": "Il-kumpanija għandha mitt impjegat.",
+      "exampleEnglish": "The company has a hundred employees.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2437.0,
+      "answer": "KOLLEGA",
+      "tokens": [
+        "K",
+        "O",
+        "L",
+        "L",
+        "E",
+        "G",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "snajja u xogħlijiet",
+      "clues": {
+        "grid": "Jaħdem miegħek"
+      },
+      "image": "",
+      "english": "Colleague",
+      "meaning": "Persuna li taħdem fl-istess post.",
+      "example": "Kollega tiegħi ġabet kejk għall-uffiċċju.",
+      "exampleEnglish": "A colleague of mine brought a cake to the office.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2438.0,
+      "answer": "MEMBRU",
+      "tokens": [
+        "M",
+        "E",
+        "M",
+        "B",
+        "R",
+        "U"
+      ],
+      "difficulty": "faċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Jagħmel parti mill-grupp"
+      },
+      "image": "",
+      "english": "Member",
+      "meaning": "Persuna li tappartjeni għal klabb jew għaqda.",
+      "example": "Sar membru tal-banda tar-raħal.",
+      "exampleEnglish": "He became a member of the village band.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2439.0,
+      "answer": "TRASPORT",
+      "tokens": [
+        "T",
+        "R",
+        "A",
+        "S",
+        "P",
+        "O",
+        "R",
+        "T"
+      ],
+      "difficulty": "faċli",
+      "category": "trasport",
+      "clues": {
+        "grid": "Busijiet u vapuri"
+      },
+      "image": "",
+      "english": "Transport",
+      "meaning": "Il-mezzi li jġorru n-nies u l-affarijiet.",
+      "example": "It-trasport pubbliku fil-belt huwa tajjeb.",
+      "exampleEnglish": "Public transport in the city is good.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2440.0,
+      "answer": "FERITA",
+      "tokens": [
+        "F",
+        "E",
+        "R",
+        "I",
+        "T",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "Qatgħa fil-ġilda"
+      },
+      "image": "",
+      "english": "Wound",
+      "meaning": "Ħsara fil-ġisem fejn il-ġilda tinqasam jew tinqata’.",
+      "example": "It-tabib naddaf il-ferita u għattieha.",
+      "exampleEnglish": "The doctor cleaned the wound and covered it.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2441.0,
+      "answer": "MARD",
+      "tokens": [
+        "M",
+        "A",
+        "R",
+        "D"
+      ],
+      "difficulty": "faċli",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "Jagħmlek ma tiflaħx"
+      },
+      "image": "",
+      "english": "Disease, illness",
+      "meaning": "Kundizzjoni li tagħmel il-ġisem ma jiflaħx.",
+      "example": "It-tabib jieħu ħsieb il-mard.",
+      "exampleEnglish": "The doctor takes care of illness.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2442.0,
+      "answer": "NGĦAS",
+      "tokens": [
+        "N",
+        "GĦ",
+        "A",
+        "S"
+      ],
+      "difficulty": "faċli",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "Jiġi meta trid torqod"
+      },
+      "image": "",
+      "english": "Sleepiness",
+      "meaning": "Il-ħtieġa tal-irqad meta tkun għajjien.",
+      "example": "Wara l-ikel ħakmitni n-ngħas.",
+      "exampleEnglish": "After lunch sleepiness overcame me.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2443.0,
+      "answer": "KAPPOTT",
+      "tokens": [
+        "K",
+        "A",
+        "P",
+        "P",
+        "O",
+        "T",
+        "T"
+      ],
+      "difficulty": "faċli",
+      "category": "ħwejjeġ u kura",
+      "clues": {
+        "grid": "Ilbies oħxon tax-xitwa"
+      },
+      "image": "",
+      "english": "Overcoat",
+      "meaning": "Ilbies twil u oħxon li jilqgħek mill-kesħa.",
+      "example": "Ilbes il-kappott, barra jagħmel il-kesħa.",
+      "exampleEnglish": "Put on your overcoat, it's cold outside.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2444.0,
+      "answer": "KULLANA",
+      "tokens": [
+        "K",
+        "U",
+        "L",
+        "L",
+        "A",
+        "N",
+        "A"
+      ],
+      "difficulty": "faċli",
+      "category": "ħwejjeġ u kura",
+      "clues": {
+        "grid": "Tilbisha ma’ għonqok"
+      },
+      "image": "",
+      "english": "Necklace",
+      "meaning": "Katina jew ħabbiet li tinxtorob madwar l-għonq.",
+      "example": "Libset kullana tal-perli.",
+      "exampleEnglish": "She wore a pearl necklace.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2445.0,
+      "answer": "LARVA",
+      "tokens": [
+        "L",
+        "A",
+        "R",
+        "V",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "annimali",
+      "clues": {
+        "grid": "Qabel ma ssir farfett"
+      },
+      "image": "",
+      "english": "Larva",
+      "meaning": "L-istadju żagħżugħ ta’ insett wara li joħroġ mill-bajda.",
+      "example": "Il-larva kielet il-weraq kollu.",
+      "exampleEnglish": "The larva ate all the leaves.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2446.0,
+      "answer": "PRIŻA",
+      "tokens": [
+        "P",
+        "R",
+        "I",
+        "Ż",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "annimali",
+      "clues": {
+        "grid": "Il-qabda tal-kaċċatur"
+      },
+      "image": "",
+      "english": "Prey",
+      "meaning": "Annimal li jinqabad u jittiekel minn annimal ieħor.",
+      "example": "Il-falkun ra l-priża tiegħu mill-għoli.",
+      "exampleEnglish": "The falcon saw its prey from above.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2447.0,
+      "answer": "RAZZA",
+      "tokens": [
+        "R",
+        "A",
+        "Z",
+        "Z",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "annimali",
+      "clues": {
+        "grid": "Tip ta’ kelb jew żiemel"
+      },
+      "image": "",
+      "english": "Breed",
+      "meaning": "Grupp ta’ annimali tal-istess speċi b’karatteristiċi simili.",
+      "example": "Il-kelb tal-fenek huwa razza Maltija.",
+      "exampleEnglish": "The Pharaoh hound is a Maltese breed.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2448.0,
+      "answer": "FAĊĊATA",
+      "tokens": [
+        "F",
+        "A",
+        "Ċ",
+        "Ċ",
+        "A",
+        "T",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "In-naħa ta’ quddiem"
+      },
+      "image": "",
+      "english": "Façade",
+      "meaning": "Il-parti ta’ quddiem ta’ bini.",
+      "example": "Il-faċċata tal-knisja hija tal-ġebel.",
+      "exampleEnglish": "The church façade is made of stone.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2449.0,
+      "answer": "SKART",
+      "tokens": [
+        "S",
+        "K",
+        "A",
+        "R",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Jintrema fil-barmil"
+      },
+      "image": "",
+      "english": "Waste, rubbish",
+      "meaning": "Affarijiet li ma jibqgħux jintużaw u jintremew.",
+      "example": "L-iskart jinġabar kull filgħodu.",
+      "exampleEnglish": "The waste is collected every morning.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2450.0,
+      "answer": "MOBBLI",
+      "tokens": [
+        "M",
+        "O",
+        "B",
+        "B",
+        "L",
+        "I"
+      ],
+      "difficulty": "medja",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Siġġijiet u armarji"
+      },
+      "image": "",
+      "english": "Furniture",
+      "meaning": "L-għamara kollha ta’ dar jew uffiċċju.",
+      "example": "Xtrajna mobbli ġodda għas-salott.",
+      "exampleEnglish": "We bought new furniture for the living room.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2451.0,
+      "answer": "ĠIBJUN",
+      "tokens": [
+        "Ġ",
+        "I",
+        "B",
+        "J",
+        "U",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "dar u għamara",
+      "clues": {
+        "grid": "Jiġbor l-ilma tax-xita"
+      },
+      "image": "",
+      "english": "Cistern, well",
+      "meaning": "Ħofra kbira taħt id-dar fejn jinġabar l-ilma tax-xita.",
+      "example": "Kull dar qadima kellha ġibjun.",
+      "exampleEnglish": "Every old house had a cistern.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2452.0,
+      "answer": "ĊERIMONJA",
+      "tokens": [
+        "Ċ",
+        "E",
+        "R",
+        "I",
+        "M",
+        "O",
+        "N",
+        "J",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "drawwiet u tradizzjonijiet",
+      "clues": {
+        "grid": "Avveniment solenni"
+      },
+      "image": "",
+      "english": "Ceremony",
+      "meaning": "Attività formali li ssir għal okkażjoni speċjali.",
+      "example": "Iċ-ċerimonja tal-gradwazzjoni saret fil-Belt.",
+      "exampleEnglish": "The graduation ceremony took place in Valletta.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2453.0,
+      "answer": "GĦARFIEN",
+      "tokens": [
+        "GĦ",
+        "A",
+        "R",
+        "F",
+        "IE",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Dak kollu li taf"
+      },
+      "image": "",
+      "english": "Knowledge",
+      "meaning": "Dak li wieħed jitgħallem u jaf.",
+      "example": "Il-kotba jżidu l-għarfien.",
+      "exampleEnglish": "Books increase knowledge.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2454.0,
+      "answer": "IMĠIEBA",
+      "tokens": [
+        "I",
+        "M",
+        "Ġ",
+        "I",
+        "E",
+        "B",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Kif iġġib ruħek"
+      },
+      "image": "",
+      "english": "Behaviour",
+      "meaning": "Il-mod kif persuna taġixxi ma’ ħaddieħor.",
+      "example": "L-imġiba tiegħu fil-klassi tjiebet.",
+      "exampleEnglish": "His behaviour in class improved.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2455.0,
+      "answer": "KORLA",
+      "tokens": [
+        "K",
+        "O",
+        "R",
+        "L",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Rabja kbira"
+      },
+      "image": "",
+      "english": "Anger, rage",
+      "meaning": "Sentiment ta’ rabja qawwija.",
+      "example": "Kisser il-platt bil-korla.",
+      "exampleEnglish": "He broke the plate in anger.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2456.0,
+      "answer": "MISTERU",
+      "tokens": [
+        "M",
+        "I",
+        "S",
+        "T",
+        "E",
+        "R",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Ħadd ma jaf x’ġara"
+      },
+      "image": "",
+      "english": "Mystery",
+      "meaning": "Xi ħaġa li ma tistax tiġi spjegata jew mifhuma.",
+      "example": "Il-għajbien tal-ktieb baqa’ misteru.",
+      "exampleEnglish": "The disappearance of the book remained a mystery.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2457.0,
+      "answer": "RABTA",
+      "tokens": [
+        "R",
+        "A",
+        "B",
+        "T",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Tgħaqqad żewġ affarijiet"
+      },
+      "image": "",
+      "english": "Tie, bond, link",
+      "meaning": "Għoqda jew konnessjoni bejn żewġ affarijiet jew nies.",
+      "example": "Bejn l-aħwa hemm rabta qawwija.",
+      "exampleEnglish": "Between the siblings there is a strong bond.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2458.0,
+      "answer": "TĦASSIB",
+      "tokens": [
+        "T",
+        "Ħ",
+        "A",
+        "S",
+        "S",
+        "I",
+        "B"
+      ],
+      "difficulty": "medja",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Il-moħħ ma jistrieħx"
+      },
+      "image": "",
+      "english": "Worry, concern",
+      "meaning": "Inkwiet li jibqa’ jdur f’moħħok.",
+      "example": "It-tħassib ta’ ommu kien jidher f’wiċċha.",
+      "exampleEnglish": "His mother's worry showed on her face.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2459.0,
+      "answer": "FRANKA",
+      "tokens": [
+        "F",
+        "R",
+        "A",
+        "N",
+        "K",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Il-ġebla tal-bini Malti"
+      },
+      "image": "",
+      "english": "Globigerina limestone",
+      "meaning": "Ġebla safra u ratba, użata fil-bini f’Malta.",
+      "example": "Id-djar qodma mibnija bil-ġebla tal-franka.",
+      "exampleEnglish": "The old houses are built of franka stone.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2460.0,
+      "answer": "GRANIT",
+      "tokens": [
+        "G",
+        "R",
+        "A",
+        "N",
+        "I",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Ġebla iebsa ħafna"
+      },
+      "image": "",
+      "english": "Granite",
+      "meaning": "Blat iebes ħafna, spiss griż jew roża.",
+      "example": "Il-bank tal-kċina huwa tal-granit.",
+      "exampleEnglish": "The kitchen counter is made of granite.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2461.0,
+      "answer": "LIMA",
+      "tokens": [
+        "L",
+        "I",
+        "M",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Biha tlixxa d-dwiefer"
+      },
+      "image": "",
+      "english": "File (tool), nail file",
+      "meaning": "Għodda ħarxa biex tħakk u tlixxa.",
+      "example": "Il-mara lixxat id-dwiefer bil-lima.",
+      "exampleEnglish": "The woman smoothed her nails with the file.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2462.0,
+      "answer": "MATERJAL",
+      "tokens": [
+        "M",
+        "A",
+        "T",
+        "E",
+        "R",
+        "J",
+        "A",
+        "L"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Minnu tagħmel xi ħaġa"
+      },
+      "image": "",
+      "english": "Material",
+      "meaning": "Is-sustanza li minnha jsir oġġett, bħall-injam jew id-drapp.",
+      "example": "Il-ġebla tal-franka hija materjal tajjeb għall-bini.",
+      "exampleEnglish": "Globigerina limestone is a good building material.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2463.0,
+      "answer": "QATRAN",
+      "tokens": [
+        "Q",
+        "A",
+        "T",
+        "R",
+        "A",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Iswed u jinsab fit-toroq"
+      },
+      "image": "",
+      "english": "Tar",
+      "meaning": "Likwidu iswed u oħxon li jintuża fit-toroq u fid-dgħajjes.",
+      "example": "Iż-żarbun twaħħal mal-qatran sħun tat-triq.",
+      "exampleEnglish": "My shoe stuck to the hot tar on the road.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2464.0,
+      "answer": "RUBIN",
+      "tokens": [
+        "R",
+        "U",
+        "B",
+        "I",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Ġebla prezzjuża ħamra"
+      },
+      "image": "",
+      "english": "Ruby",
+      "meaning": "Ġebla prezzjuża ta’ kulur aħmar qawwi.",
+      "example": "Iċ-ċurkett tagħha għandu rubinu.",
+      "exampleEnglish": "Her ring has a ruby.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2465.0,
+      "answer": "SKALPELL",
+      "tokens": [
+        "S",
+        "K",
+        "A",
+        "L",
+        "P",
+        "E",
+        "L",
+        "L"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Bih jitnaqqax il-ġebel"
+      },
+      "image": "",
+      "english": "Chisel",
+      "meaning": "Għodda tal-ħadid bit-tarf iffilat biex taqta’ l-ġebel jew l-injam.",
+      "example": "L-iskalpellin juża skalpell tal-azzar.",
+      "exampleEnglish": "The stonemason uses a steel chisel.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2466.0,
+      "answer": "ŻMERALD",
+      "tokens": [
+        "Ż",
+        "M",
+        "E",
+        "R",
+        "A",
+        "L",
+        "D"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Ġebla prezzjuża ħadra"
+      },
+      "image": "",
+      "english": "Emerald",
+      "meaning": "Ġebla prezzjuża ta’ kulur aħdar qawwi.",
+      "example": "Iċ-ċurkett għandu żmerald fin-nofs.",
+      "exampleEnglish": "The ring has an emerald in the middle.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2467.0,
+      "answer": "TURBINA",
+      "tokens": [
+        "T",
+        "U",
+        "R",
+        "B",
+        "I",
+        "N",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Iddur ghall-enerġija"
+      },
+      "image": "",
+      "english": "Turbine",
+      "meaning": "Magna b’pali li jduru biex jipproduċu l-elettriku.",
+      "example": "It-turbina tar-riħ iddur fuq l-għolja.",
+      "exampleEnglish": "The wind turbine turns on the hill.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2468.0,
+      "answer": "RIGNU",
+      "tokens": [
+        "R",
+        "I",
+        "G",
+        "N",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "ikel u xorb",
+      "clues": {
+        "grid": "Fuq il-pizza"
+      },
+      "image": "",
+      "english": "Oregano",
+      "meaning": "Pjanta aromatika li titnixxef u tintuża fit-tisjir.",
+      "example": "Roxx ftit rignu fuq il-pizza.",
+      "exampleEnglish": "Sprinkle a little oregano on the pizza.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2469.0,
+      "answer": "SAFFI",
+      "tokens": [
+        "S",
+        "A",
+        "F",
+        "F",
+        "I"
+      ],
+      "difficulty": "medja",
+      "category": "kċina",
+      "clues": {
+        "grid": "Wieħed fuq l-ieħor"
+      },
+      "image": "",
+      "english": "Layers",
+      "meaning": "Strixxa ta’ materjal li tinsab fuq jew taħt oħra.",
+      "example": "Kull saff tal-lażanja fih iz-zalza.",
+      "exampleEnglish": "Every layer of the lasagne has sauce.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2470.0,
+      "answer": "TAĦLITA",
+      "tokens": [
+        "T",
+        "A",
+        "Ħ",
+        "L",
+        "I",
+        "T",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "kċina",
+      "clues": {
+        "grid": "Affarijiet imħallta"
+      },
+      "image": "",
+      "english": "Mixture, mix",
+      "meaning": "Dak li jinkiseb meta tgħaqqad affarijiet differenti.",
+      "example": "Il-kejk isir minn taħlita ta’ bajd u dqiq.",
+      "exampleEnglish": "The cake is made from a mixture of eggs and flour.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2471.0,
+      "answer": "KURRENT",
+      "tokens": [
+        "K",
+        "U",
+        "R",
+        "R",
+        "E",
+        "N",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "natura",
+      "clues": {
+        "grid": "Ilma jew elettriku jimxi"
+      },
+      "image": "",
+      "english": "Current",
+      "meaning": "Moviment ta’ ilma, arja jew elettriku.",
+      "example": "Il-kurrent tal-baħar kien qawwi.",
+      "exampleEnglish": "The sea current was strong.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2472.0,
+      "answer": "OASI",
+      "tokens": [
+        "O",
+        "A",
+        "S",
+        "I"
+      ],
+      "difficulty": "medja",
+      "category": "natura",
+      "clues": {
+        "grid": "Ilma u palm fid-deżert"
+      },
+      "image": "",
+      "english": "Oasis",
+      "meaning": "Post fid-deżert fejn hemm ilma u pjanti.",
+      "example": "Il-karavana waqfet f’oasi.",
+      "exampleEnglish": "The caravan stopped at an oasis.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2473.0,
+      "answer": "STRETT",
+      "tokens": [
+        "S",
+        "T",
+        "R",
+        "E",
+        "T",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "natura",
+      "clues": {
+        "grid": "Baħar dejjaq"
+      },
+      "image": "",
+      "english": "Strait",
+      "meaning": "Kanal dejjaq ta’ baħar li jgħaqqad żewġ ibħra.",
+      "example": "Il-Fliegu bejn Malta u Għawdex huwa strett dejjaq.",
+      "exampleEnglish": "The channel between Malta and Gozo is a narrow strait.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2474.0,
+      "answer": "FRAZZJONI",
+      "tokens": [
+        "F",
+        "R",
+        "A",
+        "Z",
+        "Z",
+        "J",
+        "O",
+        "N",
+        "I"
+      ],
+      "difficulty": "medja",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Nofs, terz jew kwart"
+      },
+      "image": "",
+      "english": "Fraction",
+      "meaning": "Numru li juri parti minn sħiħ.",
+      "example": "Nofs huwa frazzjoni sempliċi.",
+      "exampleEnglish": "A half is a simple fraction.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2475.0,
+      "answer": "KEJL",
+      "tokens": [
+        "K",
+        "E",
+        "J",
+        "L"
+      ],
+      "difficulty": "medja",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Kemm hu twil u wiesa’"
+      },
+      "image": "",
+      "english": "Measurement",
+      "meaning": "Il-kobor jew it-tul ta’ xi ħaġa.",
+      "example": "Il-ħajjat ħa l-kejl għall-libsa.",
+      "exampleEnglish": "The tailor took the measurements for the dress.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2476.0,
+      "answer": "REĊIPJENT",
+      "tokens": [
+        "R",
+        "E",
+        "Ċ",
+        "I",
+        "P",
+        "J",
+        "E",
+        "N",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "oġġetti",
+      "clues": {
+        "grid": "Fih tqiegħed likwidu"
+      },
+      "image": "",
+      "english": "Container",
+      "meaning": "Oġġett vojt ġewwa, bħal vażett jew flixkun, biex iżomm xi ħaġa.",
+      "example": "Poġġi z-zokkor f’reċipjent magħluq.",
+      "exampleEnglish": "Put the sugar in a closed container.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2477.0,
+      "answer": "ARKIVJU",
+      "tokens": [
+        "A",
+        "R",
+        "K",
+        "I",
+        "V",
+        "J",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "postijiet",
+      "clues": {
+        "grid": "Fih dokumenti antiki"
+      },
+      "image": "",
+      "english": "Archive",
+      "meaning": "Post fejn jinżammu dokumenti u reġistri qodma.",
+      "example": "Fl-arkivju tal-Imdina hemm manuskritti qodma.",
+      "exampleEnglish": "In the Mdina archive there are old manuscripts.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2478.0,
+      "answer": "ARĊIPRIET",
+      "tokens": [
+        "A",
+        "R",
+        "Ċ",
+        "I",
+        "P",
+        "R",
+        "IE",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Il-kappillan ewlieni"
+      },
+      "image": "",
+      "english": "Archpriest",
+      "meaning": "Qassis li jmexxi paroċċa importanti.",
+      "example": "L-arċipriet bierek il-vara.",
+      "exampleEnglish": "The archpriest blessed the statue.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2479.0,
+      "answer": "KATIDRAL",
+      "tokens": [
+        "K",
+        "A",
+        "T",
+        "I",
+        "D",
+        "R",
+        "A",
+        "L"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Il-knisja tal-isqof"
+      },
+      "image": "",
+      "english": "Cathedral",
+      "meaning": "Il-knisja ewlenija ta’ djoċesi.",
+      "example": "Il-Katidral tal-Imdina huwa sabiħ ħafna.",
+      "exampleEnglish": "The Mdina Cathedral is very beautiful.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2480.0,
+      "answer": "MITRA",
+      "tokens": [
+        "M",
+        "I",
+        "T",
+        "R",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Kappell twil tal-isqof"
+      },
+      "image": "",
+      "english": "Mitre",
+      "meaning": "L-għata għolja u ppuntata li jilbes l-isqof.",
+      "example": "L-isqof libes il-mitra għall-purċissjoni.",
+      "exampleEnglish": "The bishop wore the mitre for the procession.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2481.0,
+      "answer": "NIĊĊA",
+      "tokens": [
+        "N",
+        "I",
+        "Ċ",
+        "Ċ",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Daħla fil-ħajt"
+      },
+      "image": "",
+      "english": "Niche",
+      "meaning": "Ħofra fil-ħajt ta’ dar jew triq, b’statwa ta’ qaddis.",
+      "example": "Fil-kantuniera hemm niċċa ta’ San Ġużepp.",
+      "exampleEnglish": "On the corner there is a niche of Saint Joseph.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2482.0,
+      "answer": "OSTJA",
+      "tokens": [
+        "O",
+        "S",
+        "T",
+        "J",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Tirċeviha fit-tqarbin"
+      },
+      "image": "",
+      "english": "Host (communion)",
+      "meaning": "Il-ħobża rqiqa u tonda tal-quddiesa.",
+      "example": "Il-qassis għolla l-ostja.",
+      "exampleEnglish": "The priest raised the host.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2483.0,
+      "answer": "PATRUN",
+      "tokens": [
+        "P",
+        "A",
+        "T",
+        "R",
+        "U",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Il-qaddis tar-raħal"
+      },
+      "image": "",
+      "english": "Patron saint; owner",
+      "meaning": "Qaddis li jipproteġi raħal jew belt; jew sid.",
+      "example": "San Pawl huwa l-patrun ta’ Malta.",
+      "exampleEnglish": "Saint Paul is the patron of Malta.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2484.0,
+      "answer": "PRIEDKA",
+      "tokens": [
+        "P",
+        "R",
+        "IE",
+        "D",
+        "K",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Diskors tal-qassis"
+      },
+      "image": "",
+      "english": "Sermon",
+      "meaning": "Il-kliem tal-qassis lill-poplu waqt il-quddiesa.",
+      "example": "Il-priedka tal-festa damet nofs siegħa.",
+      "exampleEnglish": "The feast sermon lasted half an hour.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2485.0,
+      "answer": "SAGRISTIJA",
+      "tokens": [
+        "S",
+        "A",
+        "G",
+        "R",
+        "I",
+        "S",
+        "T",
+        "I",
+        "J",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Fejn jilbes il-qassis"
+      },
+      "image": "",
+      "english": "Sacristy",
+      "meaning": "Kamra fil-knisja fejn jinżammu l-ilbiesi u l-oġġetti sagri.",
+      "example": "Il-qassis daħal fis-sagristija wara l-quddiesa.",
+      "exampleEnglish": "The priest went into the sacristy after Mass.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2486.0,
+      "answer": "SAWM",
+      "tokens": [
+        "S",
+        "A",
+        "W",
+        "M"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Ma tiekolx għal xi żmien"
+      },
+      "image": "",
+      "english": "Fasting",
+      "meaning": "Meta wieħed ma jiekolx għal raġuni reliġjuża jew tas-saħħa.",
+      "example": "Fir-Randan in-nies kienu jagħmlu s-sawm.",
+      "exampleEnglish": "In Lent people used to fast.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2487.0,
+      "answer": "TWEMMIN",
+      "tokens": [
+        "T",
+        "W",
+        "E",
+        "M",
+        "M",
+        "I",
+        "N"
+      ],
+      "difficulty": "medja",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Dak li temmen fih"
+      },
+      "image": "",
+      "english": "Belief",
+      "meaning": "Il-fidi jew dak li persuna temmen li hu veru.",
+      "example": "Kull reliġjon għandha t-twemmin tagħha.",
+      "exampleEnglish": "Every religion has its beliefs.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2488.0,
+      "answer": "KOLLEZZJONI",
+      "tokens": [
+        "K",
+        "O",
+        "L",
+        "L",
+        "E",
+        "Z",
+        "Z",
+        "J",
+        "O",
+        "N",
+        "I"
+      ],
+      "difficulty": "medja",
+      "category": "rikreazzjoni u sport",
+      "clues": {
+        "grid": "Ħafna oġġetti miġbura"
+      },
+      "image": "",
+      "english": "Collection",
+      "meaning": "Grupp ta’ oġġetti tal-istess tip miġbura flimkien.",
+      "example": "Għandu kollezzjoni ta’ bolol antiki.",
+      "exampleEnglish": "He has a collection of old stamps.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2489.0,
+      "answer": "PARAGRAFU",
+      "tokens": [
+        "P",
+        "A",
+        "R",
+        "A",
+        "G",
+        "R",
+        "A",
+        "F",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "skola u komunikazzjoni",
+      "clues": {
+        "grid": "Biċċa minn kitba"
+      },
+      "image": "",
+      "english": "Paragraph",
+      "meaning": "Parti minn test li tibda f’linja ġdida.",
+      "example": "Ikteb paragrafu fuq il-familja tiegħek.",
+      "exampleEnglish": "Write a paragraph about your family.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2490.0,
+      "answer": "SIMBOLU",
+      "tokens": [
+        "S",
+        "I",
+        "M",
+        "B",
+        "O",
+        "L",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "skola u komunikazzjoni",
+      "clues": {
+        "grid": "Juri idea bla kliem"
+      },
+      "image": "",
+      "english": "Symbol",
+      "meaning": "Sinjal jew stampa li tfisser xi ħaġa.",
+      "example": "Is-salib ta’ Malta huwa simbolu magħruf.",
+      "exampleEnglish": "The Maltese cross is a well-known symbol.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2491.0,
+      "answer": "SENGĦA",
+      "tokens": [
+        "S",
+        "E",
+        "N",
+        "GĦ",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "snajja u xogħlijiet",
+      "clues": {
+        "grid": "Xogħol tal-idejn b’ħila"
+      },
+      "image": "",
+      "english": "Craft, trade",
+      "meaning": "Xogħol li jitgħallmu bil-prattika, bħall-injam jew il-ġebel.",
+      "example": "In-nannu tgħallem is-sengħa tal-ħaddied.",
+      "exampleEnglish": "Grandpa learned the blacksmith's craft.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2492.0,
+      "answer": "FTEHIM",
+      "tokens": [
+        "F",
+        "T",
+        "E",
+        "H",
+        "I",
+        "M"
+      ],
+      "difficulty": "medja",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Il-partijiet jaqblu"
+      },
+      "image": "",
+      "english": "Agreement",
+      "meaning": "Meta żewġ persuni jew aktar jaqblu fuq xi ħaġa.",
+      "example": "Iż-żewġ pajjiżi laħqu ftehim.",
+      "exampleEnglish": "The two countries reached an agreement.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2493.0,
+      "answer": "SEJBA",
+      "tokens": [
+        "S",
+        "E",
+        "J",
+        "B",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Xi ħaġa li ssib"
+      },
+      "image": "",
+      "english": "Discovery, find",
+      "meaning": "Dak li jinstab, speċjalment meta jkun importanti jew ġdid.",
+      "example": "L-arkeologi għamlu sejba importanti f’Għawdex.",
+      "exampleEnglish": "The archaeologists made an important discovery in Gozo.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2494.0,
+      "answer": "SKELETRU",
+      "tokens": [
+        "S",
+        "K",
+        "E",
+        "L",
+        "E",
+        "T",
+        "R",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "L-għadam kollu flimkien"
+      },
+      "image": "",
+      "english": "Skeleton",
+      "meaning": "Il-qafas tal-għadam li jżomm il-ġisem wieqaf.",
+      "example": "Fil-mużew rajna l-iskeletru ta’ dinosawru.",
+      "exampleEnglish": "At the museum we saw a dinosaur skeleton.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2495.0,
+      "answer": "KWARANTINA",
+      "tokens": [
+        "K",
+        "W",
+        "A",
+        "R",
+        "A",
+        "N",
+        "T",
+        "I",
+        "N",
+        "A"
+      ],
+      "difficulty": "medja",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "Iżolament għall-mard"
+      },
+      "image": "",
+      "english": "Quarantine",
+      "meaning": "Żmien ta’ iżolament biex mard ma jinxtered.",
+      "example": "Il-vjaġġaturi kellhom jagħmlu kwarantina.",
+      "exampleEnglish": "The travellers had to go into quarantine.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2496.0,
+      "answer": "TAĦBIT",
+      "tokens": [
+        "T",
+        "A",
+        "Ħ",
+        "B",
+        "I",
+        "T"
+      ],
+      "difficulty": "medja",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "Il-qalb tagħmlu"
+      },
+      "image": "",
+      "english": "Beat, beating",
+      "meaning": "Daqqiet regolari, bħal dawk tal-qalb.",
+      "example": "It-tabib sema’ t-taħbit tal-qalb.",
+      "exampleEnglish": "The doctor listened to the heartbeat.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2497.0,
+      "answer": "PERJODU",
+      "tokens": [
+        "P",
+        "E",
+        "R",
+        "J",
+        "O",
+        "D",
+        "U"
+      ],
+      "difficulty": "medja",
+      "category": "żmien",
+      "clues": {
+        "grid": "Medda ta’ żmien"
+      },
+      "image": "",
+      "english": "Period",
+      "meaning": "Żmien bejn bidu u tmiem.",
+      "example": "Il-Kavallieri għexu f’Malta għal perjodu twil.",
+      "exampleEnglish": "The Knights lived in Malta for a long period.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2498.0,
+      "answer": "ANFIBJU",
+      "tokens": [
+        "A",
+        "N",
+        "F",
+        "I",
+        "B",
+        "J",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Annimal tal-ilma u l-art"
+      },
+      "image": "",
+      "english": "Amphibian",
+      "meaning": "Annimal bħaż-żrinġ li jgħix kemm fl-ilma kif ukoll fuq l-art.",
+      "example": "Iż-żrinġ huwa anfibju.",
+      "exampleEnglish": "The frog is an amphibian.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2499.0,
+      "answer": "AVORJU",
+      "tokens": [
+        "A",
+        "V",
+        "O",
+        "R",
+        "J",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Mis-snien tal-iljunfant"
+      },
+      "image": "",
+      "english": "Ivory",
+      "meaning": "Materjal abjad u iebes mis-snien kbar ta’ xi annimali.",
+      "example": "Il-kaċċa għall-avorju hija pprojbita.",
+      "exampleEnglish": "Hunting for ivory is banned.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2500.0,
+      "answer": "PARASSITA",
+      "tokens": [
+        "P",
+        "A",
+        "R",
+        "A",
+        "S",
+        "S",
+        "I",
+        "T",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Jgħix fuq ħaddieħor"
+      },
+      "image": "",
+      "english": "Parasite",
+      "meaning": "Ħlejqa li tgħix fuq jew ġo oħra u tieħu l-ikel minnha.",
+      "example": "Il-qurdien huwa parassita tal-klieb.",
+      "exampleEnglish": "The tick is a parasite of dogs.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2501.0,
+      "answer": "PREDATUR",
+      "tokens": [
+        "P",
+        "R",
+        "E",
+        "D",
+        "A",
+        "T",
+        "U",
+        "R"
+      ],
+      "difficulty": "diffiċli",
+      "category": "annimali",
+      "clues": {
+        "grid": "Jikkaċċa annimali oħra"
+      },
+      "image": "",
+      "english": "Predator",
+      "meaning": "Annimal li jaqbad u jiekol annimali oħra.",
+      "example": "L-iljun huwa predatur qawwi.",
+      "exampleEnglish": "The lion is a powerful predator.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2502.0,
+      "answer": "KRUSTAĊJU",
+      "tokens": [
+        "K",
+        "R",
+        "U",
+        "S",
+        "T",
+        "A",
+        "Ċ",
+        "J",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "baħar u sajd",
+      "clues": {
+        "grid": "Granċ, awwista, gamblu"
+      },
+      "image": "",
+      "english": "Crustacean",
+      "meaning": "Annimal tal-baħar b’qoxra iebsa u ħafna saqajn.",
+      "example": "Il-gamblu huwa krustaċju.",
+      "exampleEnglish": "The prawn is a crustacean.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2503.0,
+      "answer": "KLOROFILLA",
+      "tokens": [
+        "K",
+        "L",
+        "O",
+        "R",
+        "O",
+        "F",
+        "I",
+        "L",
+        "L",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "biedja u pjanti",
+      "clues": {
+        "grid": "Iżżomm il-weraq aħdar"
+      },
+      "image": "",
+      "english": "Chlorophyll",
+      "meaning": "Is-sustanza ħadra fil-pjanti li taqbad id-dawl tax-xemx.",
+      "example": "Il-klorofilla tgħin lill-pjanta tagħmel l-ikel.",
+      "exampleEnglish": "Chlorophyll helps the plant make food.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2504.0,
+      "answer": "ENIGMA",
+      "tokens": [
+        "E",
+        "N",
+        "I",
+        "G",
+        "M",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "emozzjonijiet u ħsieb",
+      "clues": {
+        "grid": "Ħaġa li ħadd ma jifhem"
+      },
+      "image": "",
+      "english": "Enigma, riddle",
+      "meaning": "Mistoqsija jew problema diffiċli ħafna biex tinftiehem.",
+      "example": "Il-ħajja ta’ dan il-pittur għadha enigma.",
+      "exampleEnglish": "This painter's life is still an enigma.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2505.0,
+      "answer": "PARENTELA",
+      "tokens": [
+        "P",
+        "A",
+        "R",
+        "E",
+        "N",
+        "T",
+        "E",
+        "L",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "familja",
+      "clues": {
+        "grid": "Il-qraba kollha"
+      },
+      "image": "",
+      "english": "Relatives, kin",
+      "meaning": "Il-membri kollha tal-familja, qrib u ’l bogħod.",
+      "example": "Fit-tieġ ġiet il-parentela kollha.",
+      "exampleEnglish": "All the relatives came to the wedding.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2506.0,
+      "answer": "ARMERIJA",
+      "tokens": [
+        "A",
+        "R",
+        "M",
+        "E",
+        "R",
+        "I",
+        "J",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "gwerra u difiża",
+      "clues": {
+        "grid": "Fiha jinżammu l-armi"
+      },
+      "image": "",
+      "english": "Armoury",
+      "meaning": "Post fejn jinġabru u jinżammu l-armi u l-korazzi.",
+      "example": "L-armerija tal-Palazz fiha korazzi tal-Kavallieri.",
+      "exampleEnglish": "The Palace armoury contains the Knights' armour.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2507.0,
+      "answer": "BALESTRA",
+      "tokens": [
+        "B",
+        "A",
+        "L",
+        "E",
+        "S",
+        "T",
+        "R",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "gwerra u difiża",
+      "clues": {
+        "grid": "Arma tal-vleġeġ"
+      },
+      "image": "",
+      "english": "Crossbow",
+      "meaning": "Arma antika li tispara vleġeġ żgħar u qawwija.",
+      "example": "Is-suldat immira l-balestra lejn il-bieb.",
+      "exampleEnglish": "The soldier aimed the crossbow at the gate.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2508.0,
+      "answer": "GALERA",
+      "tokens": [
+        "G",
+        "A",
+        "L",
+        "E",
+        "R",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "gwerra u difiża",
+      "clues": {
+        "grid": "Vapur bl-imqadef"
+      },
+      "image": "",
+      "english": "Galley",
+      "meaning": "Bastiment twil tal-gwerra mmexxi bl-imqadef.",
+      "example": "Il-Kavallieri kellhom galera kbira fil-Birgu.",
+      "exampleEnglish": "The Knights had a large galley in Birgu.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2509.0,
+      "answer": "KORAZZA",
+      "tokens": [
+        "K",
+        "O",
+        "R",
+        "A",
+        "Z",
+        "Z",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "gwerra u difiża",
+      "clues": {
+        "grid": "Ilbies tal-ħadid"
+      },
+      "image": "",
+      "english": "Armour",
+      "meaning": "Ilbies iebes tal-metall li jipproteġi lis-suldat.",
+      "example": "Il-kavallier libes il-korazza qabel il-battalja.",
+      "exampleEnglish": "The knight put on his armour before the battle.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2510.0,
+      "answer": "MEKKANIŻMU",
+      "tokens": [
+        "M",
+        "E",
+        "K",
+        "K",
+        "A",
+        "N",
+        "I",
+        "Ż",
+        "M",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Il-qalba tal-magna"
+      },
+      "image": "",
+      "english": "Mechanism",
+      "meaning": "Is-sistema ta’ partijiet li jaħdmu flimkien f’magna.",
+      "example": "Il-mekkaniżmu tal-arloġġ huwa delikat.",
+      "exampleEnglish": "The clock's mechanism is delicate.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2511.0,
+      "answer": "ŻIFT",
+      "tokens": [
+        "Ż",
+        "I",
+        "F",
+        "T"
+      ],
+      "difficulty": "diffiċli",
+      "category": "għodod u materjali",
+      "clues": {
+        "grid": "Iswed u jwaħħal ħafna"
+      },
+      "image": "",
+      "english": "Pitch (tar)",
+      "meaning": "Sustanza sewda u twaħħal, użata biex ma jgħaddix ilma.",
+      "example": "Kienu jgħattu l-qiegħ tad-dgħajsa biż-żift.",
+      "exampleEnglish": "They used to coat the bottom of the boat with pitch.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2512.0,
+      "answer": "KAPITELL",
+      "tokens": [
+        "K",
+        "A",
+        "P",
+        "I",
+        "T",
+        "E",
+        "L",
+        "L"
+      ],
+      "difficulty": "diffiċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Il-quċċata tal-kolonna"
+      },
+      "image": "",
+      "english": "Capital (of a column)",
+      "meaning": "Il-parti mżejna fuq nett ta’ kolonna.",
+      "example": "Il-kapitell tal-kolonna kien imnaqqax bil-weraq.",
+      "exampleEnglish": "The column's capital was carved with leaves.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2513.0,
+      "answer": "PEDESTALL",
+      "tokens": [
+        "P",
+        "E",
+        "D",
+        "E",
+        "S",
+        "T",
+        "A",
+        "L",
+        "L"
+      ],
+      "difficulty": "diffiċli",
+      "category": "mużika u arti",
+      "clues": {
+        "grid": "Bażi għall-istatwa"
+      },
+      "image": "",
+      "english": "Pedestal",
+      "meaning": "Il-bażi għolja li fuqha tistrieħ statwa jew kolonna.",
+      "example": "L-istatwa ta’ Ġesù titla’ fuq pedestall tal-ġebel.",
+      "exampleEnglish": "The statue of Jesus stands on a stone pedestal.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2514.0,
+      "answer": "EPIĊENTRU",
+      "tokens": [
+        "E",
+        "P",
+        "I",
+        "Ċ",
+        "E",
+        "N",
+        "T",
+        "R",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Fejn jibda t-terremot"
+      },
+      "image": "",
+      "english": "Epicentre",
+      "meaning": "Il-post fuq l-art eżatt fuq il-qalba tat-terremot.",
+      "example": "L-epiċentru kien fil-baħar.",
+      "exampleEnglish": "The epicentre was at sea.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2515.0,
+      "answer": "MAGMA",
+      "tokens": [
+        "M",
+        "A",
+        "G",
+        "M",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Blat imdewweb taħt l-art"
+      },
+      "image": "",
+      "english": "Magma",
+      "meaning": "Blat likwidu u sħun ħafna ġewwa d-dinja.",
+      "example": "Il-magma toħroġ bħala lava.",
+      "exampleEnglish": "Magma comes out as lava.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2516.0,
+      "answer": "METAMORFOSI",
+      "tokens": [
+        "M",
+        "E",
+        "T",
+        "A",
+        "M",
+        "O",
+        "R",
+        "F",
+        "O",
+        "S",
+        "I"
+      ],
+      "difficulty": "diffiċli",
+      "category": "natura",
+      "clues": {
+        "grid": "Bidla kbira fil-forma"
+      },
+      "image": "",
+      "english": "Metamorphosis",
+      "meaning": "Il-bidla minn forma għal oħra, bħal mill-larva għall-farfett.",
+      "example": "Iż-żrinġ jgħaddi minn metamorfosi.",
+      "exampleEnglish": "The frog goes through metamorphosis.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2517.0,
+      "answer": "DIJAMETRU",
+      "tokens": [
+        "D",
+        "I",
+        "J",
+        "A",
+        "M",
+        "E",
+        "T",
+        "R",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Jaqsam iċ-ċirku min-nofs"
+      },
+      "image": "",
+      "english": "Diameter",
+      "meaning": "Il-linja dritta li tgħaddi miċ-ċentru ta’ ċirku.",
+      "example": "Id-dijametru tar-rota huwa metru.",
+      "exampleEnglish": "The wheel's diameter is one metre.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2518.0,
+      "answer": "EŻAGONU",
+      "tokens": [
+        "E",
+        "Ż",
+        "A",
+        "G",
+        "O",
+        "N",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "numri u kwantità",
+      "clues": {
+        "grid": "Forma b’sitt naħat"
+      },
+      "image": "",
+      "english": "Hexagon",
+      "meaning": "Figura b’sitt ġnub u sitt angoli.",
+      "example": "Kull ċellula tax-xehda hija eżagonu.",
+      "exampleEnglish": "Each cell of the honeycomb is a hexagon.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2519.0,
+      "answer": "FTILA",
+      "tokens": [
+        "F",
+        "T",
+        "I",
+        "L",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "oġġetti",
+      "clues": {
+        "grid": "Fin-nofs tax-xemgħa"
+      },
+      "image": "",
+      "english": "Wick",
+      "meaning": "Il-ħajta li taqbad fix-xemgħa jew fil-musbieħ.",
+      "example": "Qtajt il-ftila biex ix-xemgħa ma tħallix duħħan.",
+      "exampleEnglish": "I trimmed the wick so the candle wouldn't smoke.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2520.0,
+      "answer": "DOLMEN",
+      "tokens": [
+        "D",
+        "O",
+        "L",
+        "M",
+        "E",
+        "N"
+      ],
+      "difficulty": "diffiċli",
+      "category": "postijiet",
+      "clues": {
+        "grid": "Blata fuq żewġ blatiet"
+      },
+      "image": "",
+      "english": "Dolmen",
+      "meaning": "Monument preistoriku ta’ ġebla ċatta fuq ġebel wieqaf.",
+      "example": "Qrib il-Qrendi hemm dolmen antik.",
+      "exampleEnglish": "Near Qrendi there is an ancient dolmen.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2521.0,
+      "answer": "IPOĠEW",
+      "tokens": [
+        "I",
+        "P",
+        "O",
+        "Ġ",
+        "E",
+        "W"
+      ],
+      "difficulty": "diffiċli",
+      "category": "postijiet",
+      "clues": {
+        "grid": "Ħal Saflieni taħt l-art"
+      },
+      "image": "",
+      "english": "Hypogeum",
+      "meaning": "Post tad-dfin imħaffer fil-blat taħt l-art.",
+      "example": "L-Ipoġew ta’ Ħal Saflieni huwa wirt dinji.",
+      "exampleEnglish": "The Ħal Saflieni Hypogeum is a world heritage site.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2522.0,
+      "answer": "LAZZARETT",
+      "tokens": [
+        "L",
+        "A",
+        "Z",
+        "Z",
+        "A",
+        "R",
+        "E",
+        "T",
+        "T"
+      ],
+      "difficulty": "diffiċli",
+      "category": "postijiet",
+      "clues": {
+        "grid": "Sptar tal-kwarantena"
+      },
+      "image": "",
+      "english": "Lazaretto",
+      "meaning": "Bini fejn kienu jżommu lil min wasal bil-baħar biex ma jxerridx il-mard.",
+      "example": "Il-Lazzarett jinsab fil-Gżira Manoel.",
+      "exampleEnglish": "The Lazaretto is on Manoel Island.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2523.0,
+      "answer": "MEGALITU",
+      "tokens": [
+        "M",
+        "E",
+        "G",
+        "A",
+        "L",
+        "I",
+        "T",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "postijiet",
+      "clues": {
+        "grid": "Ġebla kbira preistorika"
+      },
+      "image": "",
+      "english": "Megalith",
+      "meaning": "Blata enormi użata fil-bini tat-tempji l-antiki.",
+      "example": "Kull megalitu tal-Ġgantija jiżen tunnellati.",
+      "exampleEnglish": "Each megalith at Ġgantija weighs tonnes.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2524.0,
+      "answer": "KRIPTA",
+      "tokens": [
+        "K",
+        "R",
+        "I",
+        "P",
+        "T",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "reliġjon u twemmin",
+      "clues": {
+        "grid": "Kamra taħt il-knisja"
+      },
+      "image": "",
+      "english": "Crypt",
+      "meaning": "Kamra taħt l-art ta’ knisja, spiss b’oqbra.",
+      "example": "Il-Granmastri midfunin fil-kripta tal-Kon-Katidral.",
+      "exampleEnglish": "The Grand Masters are buried in the crypt of the Co-Cathedral.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2525.0,
+      "answer": "ANTOLOĠIJA",
+      "tokens": [
+        "A",
+        "N",
+        "T",
+        "O",
+        "L",
+        "O",
+        "Ġ",
+        "I",
+        "J",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "skola u komunikazzjoni",
+      "clues": {
+        "grid": "Ġabra ta’ poeżiji"
+      },
+      "image": "",
+      "english": "Anthology",
+      "meaning": "Ktieb li fih ġabra ta’ xogħlijiet ta’ diversi kittieba.",
+      "example": "Xtrajt antoloġija tal-poeżija Maltija.",
+      "exampleEnglish": "I bought an anthology of Maltese poetry.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2526.0,
+      "answer": "MANUSKRITT",
+      "tokens": [
+        "M",
+        "A",
+        "N",
+        "U",
+        "S",
+        "K",
+        "R",
+        "I",
+        "T",
+        "T"
+      ],
+      "difficulty": "diffiċli",
+      "category": "skola u komunikazzjoni",
+      "clues": {
+        "grid": "Miktub bl-id"
+      },
+      "image": "",
+      "english": "Manuscript",
+      "meaning": "Dokument jew ktieb miktub bl-id.",
+      "example": "Il-mużew għandu manuskritt tas-seklu sbatax.",
+      "exampleEnglish": "The museum has a seventeenth-century manuscript.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2527.0,
+      "answer": "PERGAMENA",
+      "tokens": [
+        "P",
+        "E",
+        "R",
+        "G",
+        "A",
+        "M",
+        "E",
+        "N",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "skola u komunikazzjoni",
+      "clues": {
+        "grid": "Folja antika tal-kitba"
+      },
+      "image": "",
+      "english": "Parchment",
+      "meaning": "Materjal tal-ġilda tal-annimali li fuqu kienu jiktbu qabel.",
+      "example": "Il-liġijiet antiki nkitbu fuq pergamena.",
+      "exampleEnglish": "The ancient laws were written on parchment.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2528.0,
+      "answer": "DITTATURA",
+      "tokens": [
+        "D",
+        "I",
+        "T",
+        "T",
+        "A",
+        "T",
+        "U",
+        "R",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Gvern ta’ persuna waħda"
+      },
+      "image": "",
+      "english": "Dictatorship",
+      "meaning": "Gvern fejn persuna waħda għandha l-poter kollu.",
+      "example": "Il-pajjiż għex snin taħt dittatura.",
+      "exampleEnglish": "The country lived for years under a dictatorship.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2529.0,
+      "answer": "INDIZJU",
+      "tokens": [
+        "I",
+        "N",
+        "D",
+        "I",
+        "Z",
+        "J",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Jgħinek issolvi misteru"
+      },
+      "image": "",
+      "english": "Clue",
+      "meaning": "Sinjal żgħir li jgħinek tiskopri l-verità.",
+      "example": "Id-ditektiv sab indizju fuq il-mejda.",
+      "exampleEnglish": "The detective found a clue on the table.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2530.0,
+      "answer": "MONARKIJA",
+      "tokens": [
+        "M",
+        "O",
+        "N",
+        "A",
+        "R",
+        "K",
+        "I",
+        "J",
+        "A"
+      ],
+      "difficulty": "diffiċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Pajjiż b’re jew reġina"
+      },
+      "image": "",
+      "english": "Monarchy",
+      "meaning": "Sistema ta’ gvern fejn ir-re jew ir-reġina jmexxu.",
+      "example": "L-Ingilterra għadha monarkija.",
+      "exampleEnglish": "England is still a monarchy.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2531.0,
+      "answer": "TESTMENT",
+      "tokens": [
+        "T",
+        "E",
+        "S",
+        "T",
+        "M",
+        "E",
+        "N",
+        "T"
+      ],
+      "difficulty": "diffiċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "L-aħħar xewqat"
+      },
+      "image": "",
+      "english": "Will, testament",
+      "meaning": "Dokument li juri lil min se tħalli l-propjetà wara mewtek.",
+      "example": "In-nutar qara t-testment tan-nannu.",
+      "exampleEnglish": "The notary read grandpa's will.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2532.0,
+      "answer": "WERRIET",
+      "tokens": [
+        "W",
+        "E",
+        "R",
+        "R",
+        "IE",
+        "T"
+      ],
+      "difficulty": "diffiċli",
+      "category": "soċjetà u liġi",
+      "clues": {
+        "grid": "Jieħu l-wirt"
+      },
+      "image": "",
+      "english": "Heir",
+      "meaning": "Persuna li tirċievi l-propjetà ta’ xi ħadd wara mewtu.",
+      "example": "Il-werriet tas-sultan kien ibnu l-kbir.",
+      "exampleEnglish": "The king's heir was his eldest son.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2533.0,
+      "answer": "BAROMETRU",
+      "tokens": [
+        "B",
+        "A",
+        "R",
+        "O",
+        "M",
+        "E",
+        "T",
+        "R",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "temp",
+      "clues": {
+        "grid": "Pressjoni fl-arja"
+      },
+      "image": "",
+      "english": "Barometer",
+      "meaning": "Strument li jbassar it-temp billi jkejjel il-pressjoni.",
+      "example": "Il-barometru niżel: ġejja x-xita.",
+      "exampleEnglish": "The barometer has dropped: rain is coming.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
+    },
+    {
+      "id": 2534.0,
+      "answer": "STETOSKOPJU",
+      "tokens": [
+        "S",
+        "T",
+        "E",
+        "T",
+        "O",
+        "S",
+        "K",
+        "O",
+        "P",
+        "J",
+        "U"
+      ],
+      "difficulty": "diffiċli",
+      "category": "ġisem u saħħa",
+      "clues": {
+        "grid": "It-tabib jisma’ bih"
+      },
+      "image": "",
+      "english": "Stethoscope",
+      "meaning": "Strument li bih it-tabib jisma’ l-qalb u l-pulmun.",
+      "example": "It-tabib uża stetoskopju biex jismagħni.",
+      "exampleEnglish": "The doctor used a stethoscope to listen to me.",
+      "eduImage": "",
+      "status": "reviewed",
+      "batch": "pakkett-2-v122",
+      "eduStatus": "complete",
+      "imageCredit": "",
+      "imageSource": ""
     }
   ],
   "plainZList": [
@@ -65597,7 +69822,6 @@
     "ZIJA",
     "ZIJU",
     "ZUNNARIJA",
-    "QLIEZET",
     "KALZETTI",
     "STAZZJON",
     "RAZZETT",
